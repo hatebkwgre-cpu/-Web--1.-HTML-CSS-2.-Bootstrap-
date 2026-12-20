@@ -1,0 +1,149 @@
+:root {
+    --accent-color: #ccff00; /* Енергійний неоново-лаймовий колір */
+    --accent-hover: #b3e600;
+    --dark-card-bg: #181a1f;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #0d0e12;
+    scroll-behavior: smooth;
+}
+
+/* Кольорові акценти та кнопки */
+.text-accent {
+    color: var(--accent-color) !important;
+}
+
+.bg-accent {
+    background-color: var(--accent-color) !important;
+}
+
+.border-accent {
+    border-color: var(--accent-color) !important;
+}
+
+.btn-accent {
+    background-color: var(--accent-color);
+    color: #0d0e12;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-accent:hover {
+    background-color: var(--accent-hover);
+    color: #0d0e12;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(204, 255, 0, 0.3);
+}
+
+.fw-black {
+    font-weight: 900;
+}
+
+.bg-dark-card {
+    background-color: var(--dark-card-bg);
+}
+
+/* Декоративна лінія під заголовками */
+.section-line {
+    width: 70px;
+    height: 4px;
+    background-color: var(--accent-color);
+    border-radius: 2px;
+}
+
+/* Hero Section */
+.hero-slide {
+    height: 100vh;
+    min-height: 600px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Картки тренувань */
+.workout-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.workout-card img {
+    height: 240px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.workout-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5) !important;
+}
+
+.workout-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Картки абонементів */
+.pricing-card {
+    transition: transform 0.3s ease;
+}
+
+.pricing-card:hover {
+    transform: translateY(-6px);
+}
+
+.popular-card {
+    transform: scale(1.03);
+}
+
+/* Таблиця розкладу */
+.table-accent {
+    background-color: var(--accent-color) !important;
+}
+
+.table-accent th {
+    background-color: var(--accent-color) !important;
+    color: #0d0e12 !important;
+    border: none;
+}
+
+/* Картки тренерів */
+.trainer-img {
+    height: 360px;
+    object-fit: cover;
+    object-position: top;
+}
+
+.trainer-card {
+    transition: transform 0.3s ease;
+}
+
+.trainer-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Віртуальний тур */
+.tour-img {
+    height: 550px;
+    object-fit: cover;
+}
+
+/* Адаптивність для мобільних пристроїв */
+@media (max-width: 991.98px) {
+    .popular-card {
+        transform: scale(1);
+    }
+}
+
+@media (max-width: 767.98px) {
+    .hero-slide {
+        height: 85vh;
+    }
+    .display-2 {
+        font-size: 2.5rem;
+    }
+    .tour-img {
+        height: 320px;
+    }
+}
